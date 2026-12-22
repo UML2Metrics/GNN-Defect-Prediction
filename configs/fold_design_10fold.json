@@ -1,0 +1,219 @@
+{
+  "total_labeled": 66222,
+  "n_folds": 10,
+  "note": "Eclipse тусдаа fold 1. Eclipse_JDT_Core fold 3-т. Бусад family greedy node-balance.",
+  "folds": {
+    "1": {
+      "families": [
+        "Eclipse"
+      ],
+      "labeled": 24194,
+      "total_nodes": 28303,
+      "n_buggy": 7154,
+      "n_norec": 4109,
+      "bug_ratio": 0.2957,
+      "pct_labeled": 36.53,
+      "train_labeled": 42028,
+      "train_pct": 63.47,
+      "n_versions": {
+        "Eclipse": 3
+      }
+    },
+    "2": {
+      "families": [
+        "Elasticsearch"
+      ],
+      "labeled": 4692,
+      "total_nodes": 5134,
+      "n_buggy": 579,
+      "n_norec": 442,
+      "bug_ratio": 0.1234,
+      "pct_labeled": 7.09,
+      "train_labeled": 61530,
+      "train_pct": 92.91,
+      "n_versions": {
+        "Elasticsearch": 1
+      }
+    },
+    "3": {
+      "families": [
+        "Eclipse_JDT_Core",
+        "orientdb",
+        "mct",
+        "Equinox",
+        "forrest"
+      ],
+      "labeled": 4663,
+      "total_nodes": 20955,
+      "n_buggy": 920,
+      "n_norec": 16292,
+      "bug_ratio": 0.1973,
+      "pct_labeled": 7.04,
+      "train_labeled": 61559,
+      "train_pct": 92.96,
+      "n_versions": {
+        "Eclipse_JDT_Core": 2,
+        "orientdb": 1,
+        "mct": 1,
+        "Equinox": 1,
+        "forrest": 3
+      }
+    },
+    "4": {
+      "families": [
+        "Neo4j",
+        "velocity",
+        "mapdb-mapdb",
+        "Apache"
+      ],
+      "labeled": 4734,
+      "total_nodes": 6164,
+      "n_buggy": 527,
+      "n_norec": 1430,
+      "bug_ratio": 0.1113,
+      "pct_labeled": 7.15,
+      "train_labeled": 61488,
+      "train_pct": 92.85,
+      "n_versions": {
+        "Neo4j": 1,
+        "velocity": 3,
+        "mapdb-mapdb": 1,
+        "Apache": 1
+      }
+    },
+    "5": {
+      "families": [
+        "xalan",
+        "Netty",
+        "antlr4",
+        "Android-Universal-Image-Loader"
+      ],
+      "labeled": 4687,
+      "total_nodes": 5608,
+      "n_buggy": 2085,
+      "n_norec": 921,
+      "bug_ratio": 0.4448,
+      "pct_labeled": 7.08,
+      "train_labeled": 61535,
+      "train_pct": 92.92,
+      "n_versions": {
+        "xalan": 4,
+        "Netty": 1,
+        "antlr4": 1,
+        "Android-Universal-Image-Loader": 1
+      }
+    },
+    "6": {
+      "families": [
+        "camel",
+        "poi",
+        "JUnit"
+      ],
+      "labeled": 4655,
+      "total_nodes": 9261,
+      "n_buggy": 1296,
+      "n_norec": 4606,
+      "bug_ratio": 0.2784,
+      "pct_labeled": 7.03,
+      "train_labeled": 61567,
+      "train_pct": 92.97,
+      "n_versions": {
+        "camel": 4,
+        "poi": 4,
+        "JUnit": 1
+      }
+    },
+    "7": {
+      "families": [
+        "hazelcast",
+        "BroadleafCommerce-broadleaf",
+        "synapse",
+        "mcMMO"
+      ],
+      "labeled": 4664,
+      "total_nodes": 6132,
+      "n_buggy": 824,
+      "n_norec": 1468,
+      "bug_ratio": 0.1767,
+      "pct_labeled": 7.04,
+      "train_labeled": 61558,
+      "train_pct": 92.96,
+      "n_versions": {
+        "hazelcast": 1,
+        "BroadleafCommerce-broadleaf": 1,
+        "synapse": 3,
+        "mcMMO": 1
+      }
+    },
+    "8": {
+      "families": [
+        "jedit",
+        "Mylyn",
+        "titan",
+        "oryx",
+        "pbeans"
+      ],
+      "labeled": 4631,
+      "total_nodes": 7395,
+      "n_buggy": 661,
+      "n_norec": 2764,
+      "bug_ratio": 0.1427,
+      "pct_labeled": 6.99,
+      "train_labeled": 61591,
+      "train_pct": 93.01,
+      "n_versions": {
+        "jedit": 5,
+        "Mylyn": 1,
+        "titan": 1,
+        "oryx": 1,
+        "pbeans": 2
+      }
+    },
+    "9": {
+      "families": [
+        "ant",
+        "xerces",
+        "ceylon-ide-eclipse",
+        "ivy"
+      ],
+      "labeled": 4664,
+      "total_nodes": 8522,
+      "n_buggy": 997,
+      "n_norec": 3858,
+      "bug_ratio": 0.2138,
+      "pct_labeled": 7.04,
+      "train_labeled": 61558,
+      "train_pct": 92.96,
+      "n_versions": {
+        "ant": 5,
+        "xerces": 3,
+        "ceylon-ide-eclipse": 1,
+        "ivy": 2
+      }
+    },
+    "10": {
+      "families": [
+        "ArgoUML",
+        "PDE_UI",
+        "lucene",
+        "log4j",
+        "ckjm"
+      ],
+      "labeled": 4638,
+      "total_nodes": 8288,
+      "n_buggy": 963,
+      "n_norec": 3650,
+      "bug_ratio": 0.2076,
+      "pct_labeled": 7.0,
+      "train_labeled": 61584,
+      "train_pct": 93.0,
+      "n_versions": {
+        "ArgoUML": 1,
+        "PDE_UI": 1,
+        "lucene": 3,
+        "log4j": 3,
+        "ckjm": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "backbone": {
+    "GraphSAGE": {
+      "T1_no_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.0043428384653594575,
+        "heads": 4
+      },
+      "T2_attr_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.0043428384653594575,
+        "heads": 4
+      },
+      "T3_gt_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.5,
+        "lr": 0.0043428384653594575,
+        "heads": 4
+      }
+    },
+    "RGCN": {
+      "T1_no_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.00958849087995904,
+        "heads": 2
+      },
+      "T2_attr_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.00958849087995904,
+        "heads": 2
+      },
+      "T3_gt_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.00958849087995904,
+        "heads": 2
+      }
+    },
+    "GIN": {
+      "T1_no_weight": {
+        "hidden": 64,
+        "n_layers": 3,
+        "dropout": 0.5,
+        "lr": 0.00386628226697335,
+        "heads": 2
+      },
+      "T2_attr_weight": {
+        "hidden": 64,
+        "n_layers": 3,
+        "dropout": 0.5,
+        "lr": 0.00386628226697335,
+        "heads": 2
+      },
+      "T3_gt_weight": {
+        "hidden": 64,
+        "n_layers": 3,
+        "dropout": 0.5,
+        "lr": 0.00386628226697335,
+        "heads": 2
+      }
+    },
+    "GraphTransformer": {
+      "T1_no_weight": {
+        "hidden": 256,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.005554703722639496,
+        "heads": 2
+      },
+      "T2_attr_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.0021408176072921494,
+        "heads": 2
+      },
+      "T3_gt_weight": {
+        "hidden": 64,
+        "n_layers": 2,
+        "dropout": 0.6,
+        "lr": 0.0028388025124670827,
+        "heads": 2
+      }
+    }
+  },
+  "ss": {
+    "iterative_pseudo": {
+      "GraphSAGE": {
+        "T1_no_weight": {
+          "iter_thresholds": [
+            0.6,
+            0.7,
+            0.8
+          ]
+        },
+        "T2_attr_weight": {
+          "iter_thresholds": [
+            0.6,
+            0.7,
+            0.8
+          ]
+        },
+        "T3_gt_weight": {
+          "iter_thresholds": [
+            0.6,
+            0.7,
+            0.8
+          ]
+        }
+      },
+      "RGCN": {
+        "T1_no_weight": {
+          "iter_thresholds": [
+            0.7,
+            0.8,
+            0.9
+          ]
+        },
+        "T2_attr_weight": {
+          "iter_thresholds": [
+            0.7,
+            0.8,
+            0.9
+          ]
+        },
+        "T3_gt_weight": {
+          "iter_thresholds": [
+            0.7,
+            0.8,
+            0.9
+          ]
+        }
+      },
+      "GIN": {
+        "T1_no_weight": {
+          "iter_thresholds": [
+            0.65,
+            0.75,
+            0.85
+          ]
+        },
+        "T2_attr_weight": {
+          "iter_thresholds": [
+            0.65,
+            0.75,
+            0.85
+          ]
+        },
+        "T3_gt_weight": {
+          "iter_thresholds": [
+            0.65,
+            0.75,
+            0.85
+          ]
+        }
+      },
+      "GraphTransformer": {
+        "T1_no_weight": {
+          "iter_thresholds": [
+            0.8,
+            0.85,
+            0.9
+          ]
+        },
+        "T2_attr_weight": {
+          "iter_thresholds": [
+            0.8,
+            0.85,
+            0.9
+          ]
+        },
+        "T3_gt_weight": {
+          "iter_thresholds": [
+            0.6,
+            0.7,
+            0.8
+          ]
+        }
+      }
+    },
+    "mean_teacher": {
+      "GraphSAGE": {
+        "T1_no_weight": {
+          "ema_decay": 0.999,
+          "consist_w": 0.1
+        },
+        "T2_attr_weight": {
+          "ema_decay": 0.999,
+          "consist_w": 0.1
+        },
+        "T3_gt_weight": {
+          "ema_decay": 0.999,
+          "consist_w": 0.1
+        }
+      },
+      "RGCN": {
+        "T1_no_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        },
+        "T2_attr_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        },
+        "T3_gt_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        }
+      },
+      "GIN": {
+        "T1_no_weight": {
+          "ema_decay": 0.99,
+          "consist_w": 0.3
+        },
+        "T2_attr_weight": {
+          "ema_decay": 0.99,
+          "consist_w": 0.3
+        },
+        "T3_gt_weight": {
+          "ema_decay": 0.99,
+          "consist_w": 0.3
+        }
+      },
+      "GraphTransformer": {
+        "T1_no_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        },
+        "T2_attr_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        },
+        "T3_gt_weight": {
+          "ema_decay": 0.9,
+          "consist_w": 0.1
+        }
+      }
+    },
+    "label_propagation": {
+      "GraphSAGE": {
+        "T1_no_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 5,
+          "lp_weight": 0.1
+        },
+        "T2_attr_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 5,
+          "lp_weight": 0.1
+        },
+        "T3_gt_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 5,
+          "lp_weight": 0.1
+        }
+      },
+      "RGCN": {
+        "T1_no_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 20,
+          "lp_weight": 0.2
+        },
+        "T2_attr_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 20,
+          "lp_weight": 0.2
+        },
+        "T3_gt_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 20,
+          "lp_weight": 0.2
+        }
+      },
+      "GIN": {
+        "T1_no_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 15,
+          "lp_weight": 0.3
+        },
+        "T2_attr_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 15,
+          "lp_weight": 0.3
+        },
+        "T3_gt_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 15,
+          "lp_weight": 0.3
+        }
+      },
+      "GraphTransformer": {
+        "T1_no_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 15,
+          "lp_weight": 0.3
+        },
+        "T2_attr_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 5,
+          "lp_weight": 0.1
+        },
+        "T3_gt_weight": {
+          "lp_alpha": 0.7,
+          "lp_iters": 15,
+          "lp_weight": 0.1
+        }
+      }
+    }
+  }
+}
